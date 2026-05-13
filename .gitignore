@@ -1,0 +1,7 @@
+# IDE files
+.vscode/
+/.vscode
+/.vscode/
+
+# Compiled files
+main.exe
